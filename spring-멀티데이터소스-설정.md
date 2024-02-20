@@ -74,7 +74,7 @@ class MetaDataSourceConfig{
 
 
 ### Test1DataSourceConfig
-```
+```kotlin
 @Configuration
 @EnableJpaRepositories(
     basePackages = ["spring.ms2709.batch.test1"],
