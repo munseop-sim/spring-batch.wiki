@@ -36,7 +36,8 @@ create schema batch collate utf8mb4_unicode_ci;
 ```
 2. batch_user 생성
 ```sql
-DROP USER 'batch_user'@'localhost';
+-- 이미 존재하는 경우 user 삭제
+-- DROP USER 'batch_user'@'localhost';
 CREATE USER 'batch_user'@'%' IDENTIFIED BY 'password';
 GRANT ALL PRIVILEGES ON batch.* TO 'batch_user'@'%';`
 ```
